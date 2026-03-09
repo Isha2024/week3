@@ -1,0 +1,7 @@
+llama-index
+llama-index-llms-groq
+llama-index-embeddings-voyageai
+llama-index-vector-stores-pinecone
+openai
+voyageai
+pinecone
